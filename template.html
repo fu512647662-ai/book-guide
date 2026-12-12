@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}} · 图解导读</title>
+  <style>
+    :root { color-scheme: light; --ink: #202e2a; --muted: #53645c; --paper: #fbfaf5; --rule: #cbd4c8; --green: #225746; --light: #eef3e9; --ochre: #8b431d; --serif: "Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", SimSun, Georgia, serif; }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Source Sans 3", "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 17px; line-height: 1.78; overflow-wrap: anywhere; }
+    main { width: min(54rem, 100%); margin: auto; padding: clamp(1rem, 5vw, 4.5rem); }
+    header { border-top: 5px solid var(--green); padding: 1.5rem 0 1.7rem; }
+    h1, h2, h3 { text-wrap: pretty; font-family: var(--serif); line-height: 1.34; margin: 0; }
+    h1 { font-size: clamp(2.15rem, 6.1vw, 4.15rem); letter-spacing: -.035em; margin: .5rem 0 1.1rem; }
+    h2 { font-size: clamp(1.5rem, 3.4vw, 2.05rem); margin: 0 0 .85rem; }
+    h3 { font-size: 1.19rem; margin: 1.35rem 0 .3rem; }
+    p { margin: .55rem 0 1rem; }
+    a { color: var(--green); text-underline-offset: .22em; text-decoration-thickness: 1px; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--ochre); outline-offset: 3px; }
+    .byline, .ref, figcaption, footer { color: var(--muted); font-size: .88rem; line-height: 1.65; }
+    .byline { margin: 0; }
+    .lead { font-family: var(--serif); font-size: clamp(1.16rem, 2.7vw, 1.42rem); margin: 0; }
+    nav { display: flex; gap: .35rem 1.25rem; flex-wrap: wrap; padding: .65rem 0; border-block: 1px solid var(--rule); font-size: .9rem; }
+    main > section { padding-top: 2.1rem; }
+    figure { background: var(--light); border: 1px solid var(--rule); border-radius: .5rem; padding: clamp(.85rem, 2.6vw, 1.5rem); margin: 1.25rem 0; break-inside: avoid; }
+    figure > h3 { margin-top: 0; }
+    figcaption { margin-top: .8rem; }
+    svg, img { display: block; max-width: 100%; height: auto; }
+    strong { color: var(--green); }
+    ul, ol { padding-inline-start: 1.5em; }
+    li + li { margin-top: .45rem; }
+    details { border-block-start: 1px solid var(--rule); padding: .7rem 0; }
+    summary { cursor: pointer; color: var(--green); font-weight: 600; }
+    details > :last-child { margin-bottom: .2rem; }
+    table { width: 100%; border-collapse: collapse; margin: .75rem 0; font-size: .95rem; }
+    th, td { border-block-end: 1px solid var(--rule); padding: .55rem .5rem; text-align: start; vertical-align: top; }
+    th { color: var(--green); }
+    footer { border-block-start: 1px solid var(--rule); margin-top: 2.5rem; padding-top: 1rem; }
+    @media (max-width: 480px) { body { font-size: 16px; } header { padding-block: 1rem 1.2rem; } main > section { padding-top: 1.65rem; } }
+    @media print { body { background: white; font-size: 11pt; } main { width: 100%; padding: 0; } nav { display: none; } h2, h3 { break-after: avoid; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="byline">{{EDITION}}</p>
+      <h1>{{TITLE}}</h1>
+      <p class="lead">{{LEAD}}</p>
+    </header>
+    {{BODY}}
+    <footer>{{SOURCE}}</footer>
+  </main>
+</body>
+</html>

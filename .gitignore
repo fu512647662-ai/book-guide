@@ -1,0 +1,6 @@
+/reading*/
+/*.html
+!/template.html
+*.epub
+*.pdf
+__pycache__/
